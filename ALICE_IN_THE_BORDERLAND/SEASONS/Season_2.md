@@ -1,6 +1,6 @@
 # Alice in Borderland – Season 2
 
-![Alice in Borderland Season 2](https://image.tmdb.org/t/p/original/2meX1nMdScFOoV4370rqHWKmXhY.jpg)
+![Alice in Borderland Season 2](https://image.tmdb.org/t/p/original/20mOwAAPwZ1vLQkw0fvuQHiG7bO.jpg)
 
 ## 1. Season Overview
 
