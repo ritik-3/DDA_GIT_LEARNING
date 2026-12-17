@@ -34,3 +34,4 @@ Together, the two movies tell a heartfelt story about friendship and change. The
 Viewers who enjoy Doraemon’s characters, time-travel adventures, and emotional stories may find both films memorable.
 
 **Overall Verdict:** A touching pair of animated films about friendship, family, and growing up.
+
