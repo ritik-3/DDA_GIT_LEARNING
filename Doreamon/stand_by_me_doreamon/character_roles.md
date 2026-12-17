@@ -71,3 +71,5 @@ Jaiko is Gian's younger sister. In the future first shown to Nobita, she is conn
 ## Conclusion
 
 Each character plays a role in Nobita's journey. Doraemon's support helps Nobita face challenges, while his relationships with Shizuka and his friends shape the future he hopes to build.
+
+
