@@ -107,3 +107,4 @@ The movie uses 3D computer animation to bring Doraemon’s world and gadgets to 
 ## ✅ Conclusion
 
 **Stand by Me Doraemon** is a heartfelt story about friendship, growing up, and learning to stand on your own. Doraemon’s gadgets bring fun and adventure, while Nobita’s journey gives the movie its emotional core.
+
