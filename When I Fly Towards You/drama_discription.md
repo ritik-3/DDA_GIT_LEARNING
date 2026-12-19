@@ -30,3 +30,6 @@ The drama is known for its gentle, optimistic tone and focus on supportive frien
 - **Main characters:** Su Zaizai, Zhang Lurang, Gu Ran, Jiang Jia and Guan Fang
 
 > This description contains mild premise spoilers but does not reveal the ending.
+
+
+
