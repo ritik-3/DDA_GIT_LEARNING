@@ -69,4 +69,4 @@ The drama combines first love, school life and close friendships in a warm comin
 Set during their school years, the series explores confidence, family expectations and the support people find in one another. Its gentle humor and warm friendships give the story an optimistic tone.
 
 **Genres:** Youth, romance, coming-of-age, school life  
-**Best for viewers who enjoy:** Sweet romances, close friend groups and feel-good stories
+**Best for viewers who enjoy:** Sweet romances, close friend groups and feel-good storiescd
