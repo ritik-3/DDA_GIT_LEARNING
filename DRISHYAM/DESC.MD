@@ -1,4 +1,4 @@
-# DRISHYAM (PART 1) – THE BEGINNING OF A MYSTERY
+# DRISHYAM  – THE BEGINNING OF A MYSTERY
 
 **Genre:** Crime | Mystery | Thriller | Drama
 
@@ -24,7 +24,7 @@ The film gradually builds suspense through unexpected developments, clever plann
 
 **Drishyam Part 1 is a powerful story about family protection, intelligence, sacrifice and the complicated relationship between truth and justice. It establishes Vijay Salgaonkar as a man whose greatest strength is not physical power or social status, but his ability to think several steps ahead of everyone else.**
 
-# DRISHYAM 2 (PART 2) – THE RETURN OF SECRETS
+# DRISHYAM (PART 2) – THE RETURN OF SECRETS
 
 **Genre:** Crime | Mystery | Psychological Thriller | Drama
 
@@ -54,7 +54,7 @@ The film builds towards a suspenseful conclusion that demonstrates how carefully
 
 **Drishyam 2 is not simply a continuation of the first film; it expands the mystery and explores the long-term consequences of secrets, revenge, justice and family loyalty. It proves that even after years have passed, the past can return when people least expect it.**
 
-# DRISHYAM 3 (PART 3) – THE FINAL CHAPTER
+# DRISHYAM (PART 3) – THE FINAL CHAPTER
 
 **Genre:** Crime | Mystery | Suspense | Thriller | Drama
 
