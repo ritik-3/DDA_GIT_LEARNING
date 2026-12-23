@@ -1,3 +1,6 @@
-.env
-/Secrate_keys_for_project
+
+docs/
+
+#confidential files
+#useless files
 
