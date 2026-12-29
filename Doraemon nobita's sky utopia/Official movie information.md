@@ -1,0 +1,4 @@
+- Official website: Doraemon 2023 Official Website
+- Movie database: Japanese Film Database
+- Full cast information: IMDb Full Cast & Crew
+- Official trailer: Watch Official Trailer

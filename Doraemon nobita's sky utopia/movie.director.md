@@ -1,0 +1,4 @@
+- Profession: Animation director
+- Country: Japan
+- Movie: Doraemon: Nobita's Sky Utopia
+- Responsibility: Directing the film, its storytelling presentation and animation direction.

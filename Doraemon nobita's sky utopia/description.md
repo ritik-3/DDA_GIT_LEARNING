@@ -16,4 +16,3 @@ During their journey, they discover a beautiful floating city where everyone app
 
 ### Conclusion
 This movie teaches us the importance of friendship, honesty, teamwork, and believing in ourselves. It is an entertaining adventure for Doraemon fans and animation lovers.
-```
